@@ -1,0 +1,32 @@
+package testng;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+public class TestNGDemo1 {
+	
+	
+	
+	@Test
+	public void helloWorld()
+	{
+		System.out.println("Hello world");
+		System.out.println("Hel");
+		Assert.assertTrue(true);
+		System.out.println("Hello");
+		
+		
+	}
+	
+	@Test
+	public void helloW()
+	{
+		System.out.println("Hello world");
+		System.out.println("Hel");
+		Assert.assertTrue(false);
+		System.out.println("Hello");
+		
+		
+	}
+
+}

@@ -1,0 +1,15 @@
+package arrays;
+
+public class ArrayDemo3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		
+		String[][] data = new String[4][3];
+		
+		
+		
+	}
+
+}

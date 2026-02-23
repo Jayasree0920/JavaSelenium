@@ -1,0 +1,42 @@
+package searchingandsorting;
+
+public class LinearSearch {
+
+	public static void main(String[] args) {
+
+		int[] arr= {8,90,45,67,43,23};
+		
+	int index =linearSearch(arr,67);
+	
+	if(index>=0) {
+		System.out.println("array found at Index" +index);
+	}
+	else if(index== -1){
+		System.out.println("element not found");
+	}
+	else {
+		System.out.println("array is empty");
+	}
+		
+
+	}
+
+	private static int linearSearch(int[] arr, int Target) {
+
+		for (int i = 0; i <= arr.length; i++) {
+			
+			if(arr[i]==Target)
+			{
+				return arr[i];
+			}
+			else {
+				return -2;
+			}
+			
+		}
+		return -1;
+
+		
+	}
+
+}

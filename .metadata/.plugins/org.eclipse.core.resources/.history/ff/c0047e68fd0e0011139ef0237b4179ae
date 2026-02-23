@@ -1,0 +1,29 @@
+package linkstesting;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class AmazonLink {
+
+	public static void main(String[] args) {
+
+        WebDriver driver = new ChromeDriver();
+        driver.get("https://www.amazon.in/");
+        driver.manage().window().maximize();
+        
+        System.out.println(driver.getCurrentUrl());
+       System.out.println(driver.getTitle());
+       
+       WebElement block =   driver.findElement(By.tagName("//div[contains(text(),'Make Money with Us')]"));
+       List<WebElement> allLinksofBlock = block.findElements(By.tagName('a'));
+       
+      System.out.println(allLinksofBlock.size());
+      
+      driver.quit();
+	}
+
+}

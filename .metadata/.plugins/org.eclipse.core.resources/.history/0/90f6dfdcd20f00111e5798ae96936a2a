@@ -1,0 +1,50 @@
+package dropdowntesting;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class DropDownTesting3 {
+
+	public static void main(String[] args) throws InterruptedException {
+
+
+
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://www.orangehrm.com/en/contact-sales");
+		driver.manage().window().maximize();
+		
+		
+		WebElement countryDropDown = driver.findElement(By.id("Form_getForm_Country"));
+		List<WebElement> links =countryDropDown.findElements(By.tagName("option"));
+		
+		System.out.println(links.size()-1);
+		
+		for(int i=0; i<links.size()-1; i++) {
+			
+			WebElement linkText = links.get(i);
+			
+			if(linkText.getText()=="Country") {
+				
+				continue;
+			}
+			else {
+			System.out.println(linkText.getText());
+			
+			}
+			
+		}
+		 Thread.sleep(2000);
+		 
+		 
+		 
+		 
+		driver.quit();
+		 
+	}
+
+}
